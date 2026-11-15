@@ -19,7 +19,7 @@ describe('Projects Page Component', () => {
     renderProjectsPage();
 
     const h1Heading = screen.getByRole('heading', { level: 1 });
-    expect(h1Heading).toHaveTextContent(/Production & Research Systems/i);
+    expect(h1Heading).toHaveTextContent(/Projects & Research Systems/i);
 
     expect(screen.getByText(/C.O.P.P.E.R./i)).toBeInTheDocument();
     expect(screen.getByText(/OphthalmoAI/i)).toBeInTheDocument();

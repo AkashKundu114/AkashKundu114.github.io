@@ -25,7 +25,7 @@ interface CareerMilestone {
 const PROFILE_METADATA: readonly ProfileMetadataItem[] = [
   { label: 'Location', value: 'Kolkata, West Bengal (Open to Relocate / Remote)' },
   { label: 'Email', value: 'akashkundu7487@gmail.com', href: 'mailto:akashkundu7487@gmail.com' },
-  { label: 'Status', value: 'Open to Full-Time & Pre-Placement Roles (2027)' },
+  { label: 'Status', value: 'Final-Year Student · Seeking First Full-Time Role (2027)' },
   { label: 'Languages', value: 'Bengali · English · Hindi' },
   { label: 'Education', value: 'B.Tech CSE - Techno India University, 2027' },
 ];
@@ -55,44 +55,44 @@ const CAREER_TIMELINE: readonly CareerMilestone[] = [
   {
     year: '2023',
     event:
-      'Began B.Tech CSE at Techno India University. Built an E2EE Multi-User Chat Application and established foundational web development skills.',
+      'Began B.Tech CSE at Techno India University. Built an E2EE multi-user chat application and established core software engineering fundamentals.',
     isCurrent: false,
   },
   {
     year: '2024',
     event:
-      'Developed early computer vision models and machine learning benchmarking tools. Completed foundational certifications.',
+      'Built early computer vision models and hardware benchmarking tools. Earned foundational certifications across Python, web development, and cloud services.',
     isCurrent: false,
   },
   {
     year: '2025',
     event:
-      'Architected a full-stack headless CMS (FastAPI + React PWA) powering this portfolio. Engineered OphthalmoAI, a clinical-grade ocular disease prediction ensemble.',
+      'Engineered OphthalmoAI (retinal disease screening platform) and TenantAPI (multi-tenant ASP.NET Core 8 API). Built the personal portfolio website and PWA.',
     isCurrent: false,
   },
   {
     year: '2026',
     event:
-      'AI Research Intern at Purposive AI, building AI-SATHI: a voice-first LangGraph operating system deployed on Azure. Launched COPPER, a local-first Electron AI OS orchestrating 12 specialized agents (+5 roadmap).',
+      'AI Research Intern at Purposive AI, building AI-SATHI: a voice-first Bengali financial ledger deployed on Azure. Built COPPER, an offline personal AI desktop assistant, and submitted high-dimensional consensus clustering research to DMKD.',
     isCurrent: true,
   },
   {
     year: '2027',
     event:
-      'Expected graduation. Actively seeking AI Engineer / Software Engineer (SWE) roles to build scalable ML systems and agentic workflows.',
+      'Graduating in 2027. Actively seeking my first full-time role as a junior or entry-level software engineer, backend developer, or machine learning engineer.',
     isCurrent: false,
   },
 ];
 
 const BIO_PARAGRAPHS = [
-  'I build agentic AI systems, RAG pipelines, and computer vision models. I got into this because a model that works well in a Jupyter notebook is still a long way from something a person can actually use. Closing that gap — between a trained model and a usable interface — is what my projects are about.',
-  'In practice, that means spending time on data prep and model fine-tuning, then just as much time engineering the FastAPI backend, LangGraph state-machines, and Electron/React frontends that sit in front of it.',
-  'Currently, I am an AI Research & Social Innovation Intern at Purposive AI, building voice-first Bengali AI tools (AI-SATHI) for rural micro-entrepreneurs, while scaling COPPER, my local-first 12-agent personal AI OS.',
+  'I am a final-year Computer Science student at Techno India University in Kolkata. I enjoy building things from scratch, whether that is a local AI assistant running offline on consumer hardware, a clinical vision prototype for eye diseases, or a full-stack web application.',
+  'I do not have a full-time industry job yet, so my focus throughout college has been building real, working projects to understand how software works from data input all the way to user interface. A machine learning model in a notebook is a great start, but connecting it to a clean backend and a responsive interface is where the real learning happens.',
+  'During my internship at Purposive AI, I worked on AI-SATHI, a voice-first assistant in Bengali for rural Self-Help Groups. On my own, I built COPPER to explore running local open-source models offline, and worked on high-dimensional consensus clustering software for my final year research project.',
 ];
 
 export default function About() {
   useDocumentTitle(
-    'About — Akash Kundu',
+    'About | Akash Kundu',
     'Background, engineering principles, and experience of Akash Kundu.'
   );
 
@@ -108,8 +108,8 @@ export default function About() {
         <div className="container">
           <div className="label reveal">about</div>
           <h1 className="reveal heading-lg" style={{ marginBottom: '48px', maxWidth: '28ch' }}>
-            B.Tech CSE student &amp; aspiring AI Engineer / SWE building scalable ML systems and
-            agentic workflows.
+            Final-year CS student learning by building software, machine learning prototypes, and
+            web apps.
           </h1>
 
           <div

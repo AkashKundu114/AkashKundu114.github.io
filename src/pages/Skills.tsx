@@ -47,7 +47,7 @@ function buildSkillGroups(
 
 export default function Skills() {
   useDocumentTitle(
-    'Skills — Akash Kundu',
+    'Skills | Akash Kundu',
     'Technical stack, languages, AI frameworks, and engineering tools.'
   );
 
@@ -173,9 +173,8 @@ export default function Skills() {
               PROVEN
             </span>
             <p style={{ fontSize: '12px', lineHeight: 1.75, fontFamily: 'var(--font-mono)' }}>
-              Every skill listed above has been validated in production or offline benchmarked
-              pipelines (AI-SATHI, COPPER, OphthalmoAI, Portfolio CMS) — backed by passing Pytest
-              suites, Alembic migrations, and real latency profiles.
+              Every skill listed above has been practiced across hands-on projects, research code,
+              and test suites (COPPER, OphthalmoAI, TenantAPI, AI-SATHI, and ResumePilot).
             </p>
           </div>
 

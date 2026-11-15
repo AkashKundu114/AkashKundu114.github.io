@@ -50,7 +50,7 @@ function extractEducationStats(items: readonly EducationItem[]): EducationStatCa
 
 export default function Education() {
   useDocumentTitle(
-    'Education — Akash Kundu',
+    'Education | Akash Kundu',
     'Academic background, coursework, and degree details.'
   );
 

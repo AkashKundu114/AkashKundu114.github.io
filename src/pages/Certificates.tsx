@@ -31,7 +31,7 @@ function filterCertificatesByCategory(
 
 export default function Certificates() {
   useDocumentTitle(
-    'Certificates — Akash Kundu',
+    'Certificates | Akash Kundu',
     'Industry certifications in AI, cloud systems, and software engineering.'
   );
 

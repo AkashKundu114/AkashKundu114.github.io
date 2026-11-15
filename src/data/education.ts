@@ -23,7 +23,7 @@ export const education: Education[] = [
     grade: 'CGPA 7.59 / 10',
     current: true,
     description:
-      'Advanced in computer science fundamentals as measured by a 7.59 CGPA across 6 completed semesters, with rigorous coursework in algorithms, data structures, and system design.',
+      'Final-year Computer Science and Engineering undergraduate with coursework in data structures, algorithms, operating systems, database systems, and machine learning. Current CGPA: 7.59 / 10 across 6 completed semesters.',
   },
   {
     id: 2,
@@ -35,7 +35,7 @@ export const education: Education[] = [
     grade: '71.6%',
     current: false,
     description:
-      'Achieved proficiency in applied sciences as measured by a 71.6% board score, by excelling in mathematics, physics, and chemistry.',
+      'Completed Higher Secondary education in Science with a 71.6% board score, focusing on mathematics, physics, and chemistry.',
   },
   {
     id: 3,
@@ -47,7 +47,7 @@ export const education: Education[] = [
     grade: '95.4%',
     current: false,
     description:
-      'Demonstrated academic excellence as measured by a 95.4% final grade, by consistently ranking in the top percentile across all foundational subjects.',
+      'Completed Secondary education with a 95.4% board score, earning high marks across mathematics and general sciences.',
   },
 ];
 

@@ -103,8 +103,8 @@ function FormNotice({ borderColor, backgroundColor, textColor, children }: FormN
 
 export default function Contact() {
   useDocumentTitle(
-    'Contact — Akash Kundu',
-    'Get in touch for AI engineering, full-stack development, and research collaborations.'
+    'Contact | Akash Kundu',
+    'Get in touch for junior software engineering, entry-level AI roles, or questions about my projects.'
   );
 
   const containerRef = useRevealChildren();
@@ -274,7 +274,7 @@ export default function Contact() {
                   backgroundColor="var(--accent-soft)"
                   textColor="var(--ink)"
                 >
-                  Message sent successfully — I will get back to you shortly.
+                  Message sent successfully. I will get back to you shortly.
                 </FormNotice>
               )}
               {submissionStatus === 'error' && (
@@ -293,7 +293,7 @@ export default function Contact() {
                   backgroundColor="var(--surface-2)"
                   textColor="var(--muted)"
                 >
-                  No contact endpoint configured — please set <code>VITE_CONTACT_API</code> or{' '}
+                  No contact endpoint configured. Please set <code>VITE_CONTACT_API</code> or{' '}
                   <code>VITE_FORMSPREE_ID</code> in <code>.env</code>.
                 </FormNotice>
               )}

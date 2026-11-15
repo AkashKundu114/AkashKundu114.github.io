@@ -171,7 +171,7 @@ export default function Privacy() {
 
           <PolicySectionCard
             label="SECTION 2.0 // LOCAL-FIRST ARCHITECTURE (COPPER)"
-            title="2. COPPER AI OS: 100% Offline &amp; Epistemic Privacy"
+            title="2. COPPER AI OS: 100% Offline &amp; Local Privacy"
           >
             <p
               style={{
@@ -210,7 +210,7 @@ export default function Privacy() {
                   Zero Cloud Sync
                 </div>
                 <div style={{ fontSize: '12px', color: 'var(--ink-2)', lineHeight: 1.65 }}>
-                  Epistemic long-term memory, session state, and vector embeddings are persisted
+                  Long-term conversation memory, session state, and vector embeddings are persisted
                   strictly within local SQLite databases and ChromaDB instances on the user&apos;s
                   physical disk. No memories are synced to remote cloud infrastructure.
                 </div>

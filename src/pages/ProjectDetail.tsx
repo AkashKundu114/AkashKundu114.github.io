@@ -102,7 +102,7 @@ export default function ProjectDetail() {
   );
 
   useDocumentTitle(
-    currentProject ? `${currentProject.title} — Akash Kundu` : 'Project Blueprint — Akash Kundu',
+    currentProject ? `${currentProject.title} | Akash Kundu` : 'Project Details | Akash Kundu',
     currentProject?.shortDesc
   );
 

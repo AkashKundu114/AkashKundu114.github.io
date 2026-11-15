@@ -84,7 +84,7 @@ function filterProjects(
 
 export default function Projects() {
   useDocumentTitle(
-    'Projects — Akash Kundu',
+    'Projects | Akash Kundu',
     'Flagship AI systems, medical screening platforms, and consensus clustering research.'
   );
 
@@ -132,7 +132,7 @@ export default function Projects() {
         <div className="container">
           <div className="label reveal">portfolio &amp; systems</div>
           <h1 className="reveal heading-lg" style={{ marginBottom: '12px', maxWidth: '28ch' }}>
-            Production &amp; Research Systems.
+            Projects &amp; Research Systems.
           </h1>
           <p
             className="reveal"
@@ -145,8 +145,8 @@ export default function Projects() {
               color: 'var(--ink-2)',
             }}
           >
-            End-to-end builds — PyTorch vision backbones, LangGraph agent swarms, FastAPI pipelines,
-            and production desktop/web interfaces.
+            End-to-end builds: PyTorch vision models, local AI desktop tools, ASP.NET Core
+            microservices, and modern web interfaces.
           </p>
 
           <LiquidGlassLens

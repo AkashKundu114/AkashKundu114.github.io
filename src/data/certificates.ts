@@ -25,7 +25,7 @@ export const certificates: Certificate[] = [
     file: '/certificates/purposive_internship.pdf',
     verifyUrl: 'https://purposiveai.com',
     description:
-      'Completed an internship developing AI-SATHI, a voice-first Bengali AI-assistant for rural SHG women. Conducted a formative field study across 8 SHGs in West Bengal to assess practical relevance.',
+      'Completed an AI research internship building AI-SATHI, a voice-first Bengali assistant for rural Self-Help Group women. Conducted field studies across 8 groups in West Bengal to understand everyday financial tracking needs.',
   },
 
   {
@@ -48,7 +48,7 @@ export const certificates: Certificate[] = [
     verifyUrl:
       'https://learn.microsoft.com/en-us/users/akashkundu-6432/credentials/1e752aca4de83ba0',
     description:
-      'Demonstrated mastery of AI integration on Azure as measured by passing the Microsoft Certified Associate exam (1BA7D6-38M756), by developing and deploying enterprise-grade AI agents and OpenAI applications.',
+      'Earned the Microsoft Certified: Azure AI Engineer Associate certification, demonstrating practical skills in deploying AI models, building conversational agents, and configuring Azure OpenAI services.',
   },
   {
     id: 'oracle-agentic-ai-foundations',
@@ -63,7 +63,7 @@ export const certificates: Certificate[] = [
     verifyUrl:
       'https://catalog-education.oracle.com/ords/certview/sharebadge?id=ADFFFC4D49A07C356C19C8AED66AFB44C084BB14F26A196AE1E848C9F1392841',
     description:
-      "Achieved foundational certification in Agentic AI as measured by Oracle University's associate exam, by demonstrating core competencies in designing and evaluating multi-agent systems.",
+      'Earned the Oracle Cloud Infrastructure 2026 Certified Agentic AI Foundations Associate credential, covering multi-agent system concepts, agent workflows, and architecture patterns.',
   },
   {
     id: 'microsoft-ml-operations-engineer',
@@ -78,7 +78,7 @@ export const certificates: Certificate[] = [
     verifyUrl:
       'https://learn.microsoft.com/en-us/users/akashkundu-6432/credentials/1ba8e6e632a47e48',
     description:
-      'Demonstrated mastery of machine learning operations on Azure as measured by passing the Microsoft Certified Associate exam (6485B9-9R34A8), by deploying, managing, and monitoring scalable ML models.',
+      'Earned the Microsoft Certified: Machine Learning Operations Engineer Associate credential, covering model packaging, CI/CD deployment pipelines, monitoring, and reproducible ML workflows on Azure.',
   },
   {
     id: 'oracle-ai-database-foundations',
@@ -92,7 +92,7 @@ export const certificates: Certificate[] = [
     file: '/certificates/oracle_ai_database.pdf',
     verifyUrl: null,
     description:
-      "Achieved foundational certification in AI Databases as measured by Oracle University's associate exam, by demonstrating core competencies in AI-driven database management and Oracle Cloud Infrastructure.",
+      'Earned the Oracle Cloud Infrastructure 2026 Certified AI Database Foundations Associate credential, covering vector databases, AI-assisted data management, and cloud database fundamentals.',
   },
   {
     id: 'aicte-aiml-internship',
@@ -106,7 +106,7 @@ export const certificates: Certificate[] = [
     file: '/certificates/aicte_aiml_internship.pdf',
     verifyUrl: null,
     description:
-      'Completed a 10-week AI-ML Virtual Internship as measured by achieving an Outstanding Grade (90–100), by developing real-world machine learning models under the Google for Developers India Edu Program.',
+      'Completed a 10-week AI and Machine Learning virtual internship supported by Google for Developers and AICTE EduSkills, achieving an Outstanding grade across hands-on Python and deep learning assignments.',
   },
   {
     id: 'deloitte-data-analytics',
@@ -120,7 +120,7 @@ export const certificates: Certificate[] = [
     file: '/certificates/deloitte_data_analytics.pdf',
     verifyUrl: null,
     description:
-      'Executed data analysis and forensic technology tasks as measured by the successful completion of the Deloitte Australia simulation, by deriving business intelligence insights from raw enterprise datasets.',
+      'Completed the Deloitte Australia Data Analytics job simulation on Forage, working with enterprise datasets, business intelligence analysis, and forensic technology case studies.',
   },
   {
     id: 'deloitte-cyber',
@@ -134,7 +134,7 @@ export const certificates: Certificate[] = [
     file: '/certificates/deloitte_cyber.pdf',
     verifyUrl: null,
     description:
-      "Conducted risk assessments and threat detection as measured by the completion of Deloitte Australia's Cyber Job Simulation, by analyzing and mitigating simulated enterprise security breaches.",
+      'Completed the Deloitte Australia Cyber Security job simulation on Forage, analyzing practical scenarios in threat detection, network incident response, and risk mitigation.',
   },
   {
     id: 'ibm-enterprise-ai',
@@ -148,7 +148,7 @@ export const certificates: Certificate[] = [
     file: '/certificates/ibm_enterprise_ai.pdf',
     verifyUrl: 'https://www.credly.com/badges/c7c52a49-bc57-4eeb-ac99-7ec573e74ccc',
     description:
-      'Gained proficiency in enterprise AI implementation as measured by the IBM SkillsBuild credential, by utilizing IBM Watson to formulate enterprise-scale machine learning strategies.',
+      'Earned the IBM SkillsBuild credential in Enterprise AI, exploring enterprise deployment strategies, IBM Watson services, and responsible AI governance.',
   },
   {
     id: 'udemy-python-bootcamp',
@@ -162,7 +162,7 @@ export const certificates: Certificate[] = [
     file: '/certificates/udemy_python_bootcamp.pdf',
     verifyUrl: 'https://ude.my/UC-77e0fe74-cab5-44f6-97f2-039a1a3c90a7',
     description:
-      'Mastered Python programming fundamentals as measured by 11.5 hours of completed coursework and a final certification, by developing scripts, object-oriented systems, and data structures.',
+      'Completed the Complete Python Bootcamp covering core programming fundamentals, object-oriented design, data structures, and automation scripting.',
   },
   {
     id: 'udemy-webdev-bootcamp',
@@ -176,7 +176,7 @@ export const certificates: Certificate[] = [
     file: '/certificates/udemy_webdev_bootcamp.pdf',
     verifyUrl: 'https://ude.my/UC-78906b7b-6124-4686-b794-cb689b4578a5',
     description:
-      'Attained full-stack web development capabilities as measured by completing 63 hours of intensive training, by building and deploying applications using HTML, CSS, JavaScript, React, Node.js, and SQL.',
+      'Completed comprehensive full-stack training covering HTML5, CSS3, JavaScript, React, Node.js, Express, and relational databases with hands-on web projects.',
   },
   {
     id: 'udemy-red-teaming',
@@ -190,7 +190,7 @@ export const certificates: Certificate[] = [
     file: '/certificates/udemy_red_teaming.pdf',
     verifyUrl: 'https://ude.my/UC-0ff91b49-8f3b-4428-808f-ce187b62d910',
     description:
-      'Mastered offensive security and exploit development as measured by completing a 17.5-hour Udemy certification, by developing custom exploits using Assembly and C.',
+      'Completed training on exploit development and offensive security concepts, studying memory layouts, Assembly fundamentals, and system security fundamentals.',
   },
   {
     id: 'udemy-javascript-20-projects',
@@ -204,7 +204,7 @@ export const certificates: Certificate[] = [
     file: '/certificates/udemy_js_20_projects.pdf',
     verifyUrl: 'https://ude.my/UC-2f1c768f-d6e2-40e5-9755-d0a5386437ae',
     description:
-      'Solidified front-end development skills as measured by completing a rigorous 8.5-hour coding challenge, by rapidly building and deploying 20 interactive projects using HTML, CSS, and JavaScript.',
+      'Completed a hands-on front-end development series building 20 interactive browser applications with vanilla JavaScript, modern DOM manipulation, and CSS animations.',
   },
 ];
 

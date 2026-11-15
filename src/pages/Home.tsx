@@ -65,7 +65,7 @@ const ENGINEERING_DOMAINS: readonly EngineeringDomain[] = [
     label: 'Modern Frontend & 3D Web UI',
     icon: '◎',
     description:
-      'Performant, tactile, and reactive interfaces — procedural Three.js WebGL, Vue.js, and desktop apps.',
+      'Performant, tactile, and reactive interfaces: procedural Three.js WebGL, Vue.js, and desktop apps.',
     technologies: [
       'Three.js',
       'WebGL',
@@ -227,8 +227,8 @@ function ParticleNetworkCanvas() {
 
 export default function Home() {
   useDocumentTitle(
-    'Akash Kundu — AI Systems & Research Engineer',
-    'Personal engineering portfolio of Akash Kundu — AI Systems, Autonomous Agents, and ML Research.'
+    'Akash Kundu | Final-Year CS Student & Builder',
+    'Personal portfolio of Akash Kundu, a final-year CS student building AI tools, vision models, and full-stack web apps.'
   );
 
   const { projects = [], certificates = [] } = useData();
@@ -294,7 +294,7 @@ export default function Home() {
                     flexShrink: 0,
                   }}
                 />
-                Final Year CSE · Open to Full-Time &amp; Pre-Placement Internships
+                Final-Year CSE Student · Looking for Entry-Level Roles &amp; Internships
               </LiquidGlassLens>
             </div>
 
@@ -302,9 +302,10 @@ export default function Home() {
               className="reveal heading-xl"
               style={{ maxWidth: '840px', marginBottom: '28px', lineHeight: 1.04 }}
             >
-              Map your thoughts. <span style={{ color: 'var(--muted)' }}>Synthesize data.</span>{' '}
+              Building practical AI tools.{' '}
+              <span style={{ color: 'var(--muted)' }}>Grounding models in code.</span>{' '}
               <span style={{ color: 'var(--accent)', WebkitTextStroke: '0px' }}>
-                Generate reality.
+                Shipping real software.
               </span>
             </h1>
 
@@ -319,9 +320,10 @@ export default function Home() {
                 color: 'var(--ink-2)',
               }}
             >
-              Final-year B.Tech CSE student at Techno India University, Kolkata. Architecting
-              production-grade autonomous AI agents, local-first ML operating systems, and
-              high-throughput full-stack platforms.
+              Final-year Computer Science student at Techno India University, Kolkata. I spend my
+              time building offline AI desktop tools, medical vision prototypes, and web apps,
+              learning how systems work end to end while preparing for my first full-time software
+              engineering role.
             </p>
 
             <div
@@ -466,9 +468,9 @@ export default function Home() {
                     lineHeight: 1.7,
                   }}
                 >
-                  Interactive 3D procedural simulation inspired by ThreeUI &amp; Three.js — modeling
-                  cross-channel marketing optimization, multi-tenant databases, and agentic LLM
-                  swarms.
+                  Interactive 3D procedural simulation inspired by ThreeUI &amp; Three.js: modeling
+                  cross-channel marketing optimization, multi-tenant databases, and agent
+                  orchestration.
                 </p>
               </div>
               <div
@@ -689,11 +691,11 @@ export default function Home() {
               <div>
                 <div className="label">hiring status · final year</div>
                 <h2 style={{ fontSize: 'clamp(1.4rem, 3vw, 2.2rem)' }}>
-                  Graduating 2027 · Open to Roles.
+                  Graduating 2027 · Looking for My First Role.
                 </h2>
                 <p style={{ fontSize: '14px', marginTop: '6px', color: 'var(--ink-2)' }}>
-                  Actively interviewing for AI Engineering, MLOps, &amp; Full-Stack Software
-                  Engineer roles. Based in Kolkata, open to Relocation &amp; Remote.
+                  Final-year student looking for entry-level Software Engineer, AI, or Full-Stack
+                  roles and internships. Based in Kolkata, open to Relocation &amp; Remote.
                 </p>
               </div>
               <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>

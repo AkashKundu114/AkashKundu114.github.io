@@ -242,7 +242,7 @@ export default function Terms() {
                 color: 'var(--ink)',
               }}
             >
-              3. OphthalmoAI: Academic Research Only — Not a Certified Medical Device
+              3. OphthalmoAI: Academic Research Only: Not a Certified Medical Device
             </h2>
             <p
               style={{
